@@ -49,6 +49,8 @@
 | REQ-013 | The system shall provide a native mobile app. | Won't (this release) | Student survey | Not applicable: deferred. | Deferred |
 
 
+| 1.0 | 20-Jan | A. Khan | Library Director | Baseline approved |
+
 
 \## End of Document
 
